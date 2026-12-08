@@ -1,0 +1,5 @@
+.DS_Store
+*.dmg
+*.exe
+*.msi
+SHA256SUMS.txt
