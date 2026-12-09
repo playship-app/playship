@@ -27,7 +27,8 @@
 ### 通过 Homebrew 安装（macOS 推荐）
 
 ```bash
-brew install --cask --no-quarantine playship-app/tap/playship
+brew install --cask playship-app/tap/playship
+xattr -cr /Applications/PlayShip.app
 ```
 
 ### 手动下载安装包
@@ -42,7 +43,7 @@ brew install --cask --no-quarantine playship-app/tap/playship
 
 ### macOS 公测版首次打开说明
 
-公测验证阶段的安装包暂未做 Apple 商业公证。使用上方 Homebrew `--no-quarantine` 安装会自动跳过拦截；如果是手动下载 `.dmg` 拖入「应用程序」后首次双击提示“无法验证开发者”或“文件已损坏”，在终端执行一次以下命令即可正常打开：
+公测验证阶段的安装包暂未做 Apple 商业公证。安装后若首次双击提示“无法验证开发者”或“文件已损坏”，在终端执行一次以下命令即可正常打开：
 
 ```bash
 xattr -cr /Applications/PlayShip.app

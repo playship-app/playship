@@ -27,7 +27,8 @@
 ### Install via Homebrew (Recommended on macOS)
 
 ```bash
-brew install --cask --no-quarantine playship-app/tap/playship
+brew install --cask playship-app/tap/playship
+xattr -cr /Applications/PlayShip.app
 ```
 
 ### Direct Installers
@@ -42,7 +43,7 @@ Grab the latest installer from the **Releases** tab on the right:
 
 ### macOS First-Launch Note (Public Beta)
 
-During the public beta period, macOS builds are not yet Apple-notarized. Installing via Homebrew with `--no-quarantine` skips Gatekeeper automatically. If you install manually from a `.dmg` and macOS says *"PlayShip is damaged and can't be opened"* or *"cannot be verified"*, drag `PlayShip.app` to `/Applications` and run once in Terminal:
+During the public beta period, macOS builds are not yet Apple-notarized. If macOS says *"PlayShip is damaged and can't be opened"* or *"cannot be verified"* after installing, run once in Terminal:
 
 ```bash
 xattr -cr /Applications/PlayShip.app
