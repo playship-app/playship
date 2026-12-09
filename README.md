@@ -7,6 +7,7 @@
 </p>
 
 <p>
+  <a href="https://playship.kardlab.site">Website</a> ·
   <a href="#download">Download</a> ·
   <a href="#screenshots">Screenshots</a> ·
   <a href="#key-features">Features</a> ·

@@ -7,6 +7,7 @@
 </p>
 
 <p>
+  <a href="https://playship.kardlab.site">官网</a> ·
   <a href="#下载安装">下载安装</a> ·
   <a href="#界面预览">界面预览</a> ·
   <a href="#核心能力">核心能力</a> ·
