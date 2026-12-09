@@ -20,21 +20,29 @@
 
 </div>
 
-> **Public Beta (`v0.8.0-beta`)**: This repository hosts official PlayShip Desktop release binaries, documentation, and community issue tracking. Looking for our 100% offline open-source CLI & GitHub Action? Check out `playship-app/playship-doctor`.
+> **Public Beta (`v0.8.0-beta`)**: All Pro features are unlocked for free during public beta. Want to lock in a **$29 one-time lifetime Pro license** before v1.0 launches (no payment today)? [Join the Early-Bird list](https://tally.so/r/5Xz5EZ). Looking for our 100% offline open-source CLI & GitHub Action? Check out `playship-app/playship-doctor`.
 
 ## Download
+
+### Install via Homebrew (Recommended on macOS)
+
+```bash
+brew install --cask --no-quarantine playship-app/tap/playship
+```
+
+### Direct Installers
 
 Grab the latest installer from the **Releases** tab on the right:
 
 | Platform | Architecture | Format | Status |
 | :--- | :---: | :---: | :---: |
 | **macOS** | Apple Silicon (`arm64`) | `.dmg` | Available (`v0.8.0-beta`) |
-| **macOS** | Intel (`x64`) | `.dmg` | Coming soon |
+| **macOS** | Intel (`x64`) | `.dmg` | Available (`v0.8.0-beta`) |
 | **Windows** | `x64` | `.msi` / `.exe` | Coming soon |
 
 ### macOS First-Launch Note (Public Beta)
 
-During the public beta period, macOS builds are not yet Apple-notarized. If macOS says *"PlayShip is damaged and can't be opened"* or *"cannot be verified"*, drag `PlayShip.app` to `/Applications` and run once in Terminal:
+During the public beta period, macOS builds are not yet Apple-notarized. Installing via Homebrew with `--no-quarantine` skips Gatekeeper automatically. If you install manually from a `.dmg` and macOS says *"PlayShip is damaged and can't be opened"* or *"cannot be verified"*, drag `PlayShip.app` to `/Applications` and run once in Terminal:
 
 ```bash
 xattr -cr /Applications/PlayShip.app
