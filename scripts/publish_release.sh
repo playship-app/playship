@@ -3,7 +3,7 @@ set -euo pipefail
 
 # Package & upload a PlayShip Desktop release artifact to the public release repo.
 # Usage:
-#   ./scripts/publish_release.sh v0.8.0-beta /path/to/PlayShip_0.8.0_aarch64.dmg
+#   ./scripts/publish_release.sh v0.8.1-beta /path/to/PlayShip_0.8.1_aarch64.dmg
 
 TAG="${1:-}"
 DMG_PATH="${2:-}"
@@ -11,7 +11,7 @@ REPO="playship-app/playship"
 
 if [ -z "$TAG" ] || [ -z "$DMG_PATH" ]; then
   echo "Usage: $0 <tag> <path-to-dmg>"
-  echo "Example: $0 v0.8.0-beta ../playship/apps/desktop/src-tauri/target/release/bundle/dmg/PlayShip_0.8.0_aarch64.dmg"
+  echo "Example: $0 v0.8.1-beta ../playship/apps/desktop/src-tauri/target/release/bundle/dmg/PlayShip_0.8.1_aarch64.dmg"
   exit 1
 fi
 

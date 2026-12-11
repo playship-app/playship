@@ -5,7 +5,7 @@ labels: bug
 ---
 
 ### Environment / 运行环境
-- **PlayShip Version**: (e.g. `v0.8.0-beta`)
+- **PlayShip Version**: (e.g. `v0.8.1-beta`)
 - **OS & Arch**: (e.g. `macOS 15.x Apple Silicon` / `Windows 11 x64`)
 
 ### What happened? / 问题描述

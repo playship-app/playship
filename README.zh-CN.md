@@ -21,7 +21,7 @@
 
 </div>
 
-> **公开测试版（`v0.8.0-beta`）**：公测期间全部 Pro 功能免费开放。想在 v1.0 正式发布前锁定 **$29 终身买断早鸟价**（无需预付）？[登记早鸟名额](https://tally.so/r/5Xz5EZ)。如果你在寻找 100% 离线的开源上架体检 CLI 与 GitHub Action，请前往 `playship-app/playship-doctor`。
+> **公开测试版（`v0.8.1-beta`）**：公测期间全部 Pro 功能免费开放。想在 v1.0 正式发布前锁定 **$29 终身买断早鸟价**（无需预付）？[登记早鸟名额](https://tally.so/r/5Xz5EZ)。如果你在寻找 100% 离线的开源上架体检 CLI 与 GitHub Action，请前往 `playship-app/playship-doctor`。
 
 ## 下载安装
 
@@ -38,8 +38,8 @@ xattr -cr /Applications/PlayShip.app
 
 | 平台 | 架构 | 安装包格式 | 当前状态 |
 | :--- | :---: | :---: | :---: |
-| **macOS** | Apple Silicon (`arm64`) | `.dmg` | 已发布（`v0.8.0-beta`） |
-| **macOS** | Intel (`x64`) | `.dmg` | 已发布（`v0.8.0-beta`） |
+| **macOS** | Apple Silicon (`arm64`) | `.dmg` | 已发布（`v0.8.1-beta`） |
+| **macOS** | Intel (`x64`) | `.dmg` | 已发布（`v0.8.1-beta`） |
 | **Windows** | `x64` | `.msi` / `.exe` | 即将推出 |
 
 ### macOS 公测版首次打开说明
