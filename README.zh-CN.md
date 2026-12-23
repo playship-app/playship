@@ -21,7 +21,7 @@
 
 </div>
 
-> **公开测试版（`v0.8.1-beta`）**：公测期间全部 Pro 功能免费开放。想在 v1.0 正式发布前锁定 **$29 终身买断早鸟价**（无需预付）？[登记早鸟名额](https://tally.so/r/5Xz5EZ)。如果你在寻找 100% 离线的开源上架体检 CLI 与 GitHub Action，请前往 `playship-app/playship-doctor`。
+> **公开测试版（`v0.8.4-beta`）**：公测期间全部 Pro 功能免费开放。想在 v1.0 正式发布前锁定 **$29 终身买断早鸟价**（无需预付）？[登记早鸟名额](https://tally.so/r/5Xz5EZ)。如果你在寻找 100% 离线的开源上架体检 CLI 与 GitHub Action，请前往 `playship-app/playship-doctor`。
 
 ## 下载安装
 
@@ -38,8 +38,8 @@ xattr -cr /Applications/PlayShip.app
 
 | 平台 | 架构 | 安装包格式 | 当前状态 |
 | :--- | :---: | :---: | :---: |
-| **macOS** | Apple Silicon (`arm64`) | `.dmg` | 已发布（`v0.8.1-beta`） |
-| **macOS** | Intel (`x64`) | `.dmg` | 已发布（`v0.8.1-beta`） |
+| **macOS** | Apple Silicon (`arm64`) | `.dmg` | 已发布（`v0.8.4-beta`） |
+| **macOS** | Intel (`x64`) | `.dmg` | 已发布（`v0.8.4-beta`） |
 | **Windows** | `x64` | `.msi` / `.exe` | 即将推出 |
 
 ### macOS 公测版首次打开说明
@@ -68,7 +68,7 @@ xattr -cr /Applications/PlayShip.app
 
 - **发版前深度体检与权限基线**：纯 Rust 离线解析 `.aab`，秒检 16 KB ELF64 页对齐、Upload Key 指纹、可调试标志、Target SDK 与 16 项高危受限权限，支持项目级权限声明白名单管理。
 - **多轨道灰度发布控制**：一站式上传 `.aab`、ProGuard mapping 与 Native 调试符号，支持 `5% → 20% → 50% → 100%` 灰度推进、暂停/恢复轨道与完整发布历史追溯。
-- **170 国家/地区 PPP 定价工作台**：内置离线购买力平价（PPP）试算沙盒与批量调价工作台，支持订阅与一次性商品，并自动保存调价前快照以便回滚。
+- **174 国家/地区 PPP 定价与促销工作台**：内置离线购买力平价（PPP）试算沙盒与批量调价工作台，支持订阅与一次性商品折扣、免费试用、定时起止时间调度、实时折后价预览与调价前快照回滚。
 - **多语种商店文案与截图差异同步**：集中管理多语种标题、简介、更新日志与多设备截图，推送 Play Console 前先看清晰 Diff。
 - **自带 API Key（BYOK）AI 翻译与文案（永久免费）**：支持接入你自己的 OpenAI / Gemini / Claude / 本地 Ollama 密钥做多语言翻译与更新日志润色，零加价、零付费墙。
 - **内置本地 MCP Server**：可与 Claude Desktop、Cursor 等 AI 工具直连，用自然语言协同完成发版前检查与状态查询。

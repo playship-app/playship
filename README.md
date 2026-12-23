@@ -21,7 +21,7 @@
 
 </div>
 
-> **Public Beta (`v0.8.1-beta`)**: All Pro features are unlocked for free during public beta. Want to lock in a **$29 one-time lifetime Pro license** before v1.0 launches (no payment today)? [Join the Early-Bird list](https://tally.so/r/5Xz5EZ). Looking for our 100% offline open-source CLI & GitHub Action? Check out `playship-app/playship-doctor`.
+> **Public Beta (`v0.8.4-beta`)**: All Pro features are unlocked for free during public beta. Want to lock in a **$29 one-time lifetime Pro license** before v1.0 launches (no payment today)? [Join the Early-Bird list](https://tally.so/r/5Xz5EZ). Looking for our 100% offline open-source CLI & GitHub Action? Check out `playship-app/playship-doctor`.
 
 ## Download
 
@@ -38,8 +38,8 @@ Grab the latest installer from the **Releases** tab on the right:
 
 | Platform | Architecture | Format | Status |
 | :--- | :---: | :---: | :---: |
-| **macOS** | Apple Silicon (`arm64`) | `.dmg` | Available (`v0.8.1-beta`) |
-| **macOS** | Intel (`x64`) | `.dmg` | Available (`v0.8.1-beta`) |
+| **macOS** | Apple Silicon (`arm64`) | `.dmg` | Available (`v0.8.4-beta`) |
+| **macOS** | Intel (`x64`) | `.dmg` | Available (`v0.8.4-beta`) |
 | **Windows** | `x64` | `.msi` / `.exe` | Coming soon |
 
 ### macOS First-Launch Note (Public Beta)
@@ -68,7 +68,7 @@ Verify file integrity against `SHA256SUMS.txt` attached to each GitHub Release.
 
 - **Pre-Release Preflight & Permission Baseline**: Pure-Rust `.aab` inspection for 16 KB ELF64 page alignment, Upload Key SHA-256 pinning, `debuggable` guard, targetSdk compliance, and Google Play restricted permission tracking with project-level declarations.
 - **Multi-Track Rollout Control**: Upload `.aab` + ProGuard mapping + native debug symbols, manage staged rollouts (`5% → 20% → 50% → 100%`), halt or resume tracks, and audit release history without leaving your desktop.
-- **170-Region PPP Pricing Workbench**: Offline Purchasing Power Parity (PPP) pricing sandbox + batch region pricing calculator with rollback snapshots for subscriptions and one-time products.
+- **174-Region PPP Pricing & Promotions Workbench**: Offline Purchasing Power Parity (PPP) pricing sandbox + batch region pricing calculator with rollback snapshots, subscription & one-time promotional offers (discounts, free trials, auto scheduling), and live discounted pricing previews.
 - **Multi-Locale Store Assets & Screenshot Diff**: Manage titles, descriptions, release notes, and multi-device screenshots across locales with visual diff before pushing to Play Console.
 - **BYOK AI Translation & Release Notes (100% Free)**: Bring your own OpenAI / Gemini / Claude / local Ollama key for multilingual store listings and release notes — zero markup, zero paywall.
 - **Local MCP Server**: Connect Claude Desktop, Cursor, or other MCP clients directly to your local PlayShip workspace for AI-assisted release checks.
