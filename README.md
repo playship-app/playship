@@ -21,7 +21,7 @@
 
 </div>
 
-> **Public Beta (`v0.8.5-beta`)**: All Pro features are unlocked for free during public beta. Want to lock in a **$29 one-time lifetime Pro license** before v1.0 launches (no payment today)? [Join the Early-Bird list](https://tally.so/r/5Xz5EZ). Looking for our 100% offline open-source CLI & GitHub Action? Check out `playship-app/playship-doctor`.
+> **Public Beta (`v0.8.6-beta`)**: All Pro features are unlocked for free during public beta. Want to lock in a **$29 one-time lifetime Pro license** before v1.0 launches (no payment today)? [Join the Early-Bird list](https://tally.so/r/5Xz5EZ). Looking for our 100% offline open-source CLI & GitHub Action? Check out `playship-app/playship-doctor`.
 
 ## Download
 
@@ -38,8 +38,8 @@ Grab the latest installer from the **Releases** tab on the right:
 
 | Platform | Architecture | Format | Status |
 | :--- | :---: | :---: | :---: |
-| **macOS** | Apple Silicon (`arm64`) | `.dmg` | Available ([`v0.8.5-beta`](https://github.com/playship-app/playship/releases/tag/v0.8.5-beta)) |
-| **macOS** | Intel (`x64`) | `.dmg` | Available ([`v0.8.5-beta`](https://github.com/playship-app/playship/releases/tag/v0.8.5-beta)) |
+| **macOS** | Apple Silicon (`arm64`) | `.dmg` | Available ([`v0.8.6-beta`](https://github.com/playship-app/playship/releases/tag/v0.8.6-beta)) |
+| **macOS** | Intel (`x64`) | `.dmg` | Available ([`v0.8.6-beta`](https://github.com/playship-app/playship/releases/tag/v0.8.6-beta)) |
 | **Windows** | `x64` | `.msi` / `.exe` | Coming soon |
 
 ### macOS First-Launch Note (Public Beta)
@@ -67,7 +67,7 @@ Verify file integrity against `SHA256SUMS.txt` attached to each GitHub Release.
 ## Key Features
 
 - **Pre-Release Preflight & Permission Baseline**: Pure-Rust `.aab` inspection for 16 KB ELF64 page alignment, Upload Key SHA-256 pinning, `debuggable` guard, targetSdk compliance, and Google Play restricted permission tracking with project-level declarations.
-- **Multi-Track Rollout Control**: Upload `.aab` + ProGuard mapping + native debug symbols, manage staged rollouts (`5% → 20% → 50% → 100%`), halt or resume tracks, and audit release history without leaving your desktop.
+- **Multi-Track Rollout & Notifications Center**: Upload `.aab` + ProGuard mapping + native debug symbols, manage staged rollouts (`5% → 20% → 50% → 100%`), use unified track promotion, halt or resume tracks, audit release history, and inspect app-scoped alerts in the dedicated Notifications Center.
 - **174-Region PPP Pricing & Promotions Workbench**: Offline Purchasing Power Parity (PPP) pricing sandbox + batch region pricing calculator with rollback snapshots, subscription & one-time promotional offers (discounts, free trials, auto scheduling), and live discounted pricing previews.
 - **Multi-Locale Store Assets & Screenshot Diff**: Manage titles, descriptions, release notes, and multi-device screenshots across locales with visual diff, per-project metadata isolation, and explicit opt-in sync during release review.
 - **BYOK AI Translation & Release Notes (100% Free)**: Bring your own OpenAI / Gemini / Claude / local Ollama key for multilingual store listings and release notes — zero markup, zero paywall.
